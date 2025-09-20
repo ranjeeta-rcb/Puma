@@ -1,0 +1,754 @@
+#navbar {
+    border: 2px solid red;
+    height: 60px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;  
+    align-items: center;
+    padding: 0 20px;  
+    box-sizing: border-box;
+    background-color: black;
+    color: white;   
+    border: none; 
+}
+
+.navbar1,
+.navbar2 {
+    display: flex;
+    align-items: center;
+    gap: 20px;  
+     border: none; 
+}
+
+.navbar1 {
+    flex: 1;  
+    justify-content: flex-start;
+     border: none; 
+}
+
+.navbar2 {
+    justify-content: flex-end;
+     border: none; 
+}
+
+.navbar1 h1,
+.navbar2 h1 {
+    font-size: 16px;  
+    margin: 0;
+    font-weight: normal;
+    cursor: pointer;
+     border: none; 
+}
+
+.hover:hover{
+    text-decoration: underline;
+    color: grey;
+}
+
+.smoke:hover{
+    background-color: grey;
+    border-radius: 50%;
+}
+#parent2{
+    border: 2px solid green;
+    height: 400px;
+    width: 100%;
+    display: flex;
+     border: none; 
+}
+.rose1,.rose2{
+    border: 1px solid red;
+    height: 100%;
+    width: 50%;
+     border: none; 
+}
+
+.rose1{
+    background-image: url("https://img.freepik.com/free-photo/romantic-white-woman-with-long-brown-hair-looking-away-with-dreamy-smile-posing-sunny-autumn-day_197531-6930.jpg?semt=ais_hybrid&w=740&q=80");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.rose2{
+    background-image: url("https://t3.ftcdn.net/jpg/06/03/53/62/360_F_603536216_1d1BgqIeUxkwrd8623dLmXnjv82MTic1.jpg");
+ background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.rose-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;    
+    z-index: 2;   
+     
+}
+
+.rose-content h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.rose-content h2 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.rose-content button {
+    padding: 10px 20px;
+    border: none;
+    background: white;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.rose-content button:hover {
+    background: black;
+    color: white;
+    border: 1px solid white;
+     border: none; 
+}
+#parent3{
+     border: 2px solid green;
+    height: 400px;
+    width: 100%;
+  position: relative;
+   border: none; 
+
+}
+
+.group-pic {
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/050/809/389/small_2x/beautiful-stylish-models-showcasing-the-latest-fashion-trends-photo.jpeg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 100%;   
+    width: 100%;    
+}
+.group-content {
+    position: absolute;
+    top: 50%;
+    left: 70%;
+    text-align: center;
+    color: white;    
+    z-index: 2;    
+}
+#parent3>.group-content {
+    position: absolute;   
+    top: 30%;
+    left: 50%;  
+    text-align: center;
+    color: white;    
+    z-index: 2;    
+}
+
+#parent3>.group-content h2 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+.group-content h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+}
+
+#parent4 {
+    border: 2px solid green;
+    height: 400px;
+    width: 100%;
+    background-image: url("https://w0.peakpx.com/wallpaper/684/51/HD-wallpaper-black-thar.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    color: aliceblue;
+    position: relative;   
+     border: none; 
+}
+
+.speedcat-content {
+    position: absolute;   
+    top: 50%;           
+    left: 75%;
+    transform: translate(-50%, -50%);  
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+
+.speedcat-content h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.speedcat-content h2 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.speedcat-content h4 {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.speedcat-content button {
+    padding: 10px 20px;
+    border: none;
+    background: white;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.speedcat-content button:hover {
+    background: black;
+    color: white;
+    border: 1px solid white;
+     border: none; 
+}
+#kid{
+    border: 2px solid green;
+    height: 400px;
+    width: 100%;
+    background-image: url("https://wallpapercave.com/wp/wp6323188.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    color: aliceblue;
+    position: relative;   
+     border: none; 
+}
+.kid-content {
+    position: absolute;   
+    top: 50%;           
+    left: 70%;
+    transform: translate(-50%, -50%);  
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+
+.kid-content h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.kid-content h2 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+#sindhu{
+    border: 2px solid green;
+    height: 400px;
+    width: 100%;
+    background-image: url("https://img.onmanorama.com/content/dam/mm/en/sports/other-sports/images/2025/4/9/pv-sindhu-bai-media.jpg?w=1120&h=583");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    color: aliceblue;
+    position: relative;   
+     border: none; 
+}
+.sindhu-content {
+    position: absolute;   
+    top: 50%;           
+    left: 65%;
+    transform: translate(-50%, -50%);  
+    text-align: center;
+    color: white;
+    z-index: 2;
+     border: none; 
+}
+
+.sindhu-content h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.sindhu-content h2 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+#headliner{
+    border: 2px solid green;
+    height: 400px;
+    width: 100%;
+     background-image: url("https://thumbs.dreamstime.com/b/assorted-sports-equipment-black-11153245.jpg");
+    background-size: 100% 100%;
+    color: aliceblue;
+    position: relative;  
+     border: none;  
+}
+.headliner-content {
+    position: absolute;   
+    top: 80%;           
+    left: 70%;
+    transform: translate(-50%, -50%);  
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+
+.headliner-content h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.headliner-content h2 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+
+#content{
+background-color: rgba(135, 207, 235, 0.452);
+padding: 10px 20px;
+margin: 50px 0;
+}
+
+#circle{
+    border: 1px solid green;
+    height: 300px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+     border: none; 
+}
+.circle-content1,.circle-content2,.circle-content3,.circle-content4{
+   height: 120px;
+    width: 120px;
+    border: 1px solid green;
+    border-radius: 50%;
+    background-color: grey;
+     border: none; 
+
+    
+    display: flex;
+    align-items: center;    
+    justify-content: center; 
+    text-align: center;   
+    color: white;        
+    font-weight: bold;
+
+}
+
+#cloths{
+    border: 1px solid green;
+    height: 300px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+     border: none; 
+}
+.cloth1,.cloth2,.cloth3,.cloth4{
+    border: 1px solid red;
+    height: 100%;
+    width: 25%;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+     border: none; 
+}
+
+.cloth1{
+    background-image: url("https://images.pexels.com/photos/15277549/pexels-photo-15277549/free-photo-of-good-looking-man-in-a-suit-sitting-with-a-camera-in-his-hands.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.cloth2{
+    background-image: url("https://i.pinimg.com/736x/02/d3/f3/02d3f38be8063cf2bc07cc8c20f8dae8.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.cloth3{
+    background-image: url("https://media.istockphoto.com/id/1194940228/photo/fit-woman-jumping.jpg?s=612x612&w=0&k=20&c=cgZmALn1w82x7GWkqvrJbcg17eh18EgNEBrC50lKtaI=");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.cloth4{
+    background-image: url("https://assets.ajio.com/medias/sys_master/root/20230606/voC3/647eef98d55b7d0c63512888/-473Wx593H-469447295-grey-MODEL.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+
+#shoes{
+    border: 2px solid green;
+    height: 400px;
+    width: 100%;
+     background-image: url("https://images.puma.com/image/upload/q_auto,f_auto,w_770/regional/~regional~SEA~others~KOP~004+-+PDP+Content~AW25~25AW_Ecom_Train_Hyrox_EPDP_Feature-Grid_Desk-Tab-Mob_750x375px_Product_Women.jpg/fmt/jpg/fmt/png");
+    background-size: 100% 100%;
+    color: aliceblue;
+    position: relative;   
+     border: none; 
+}
+.shoes-content {
+    position: absolute;   
+    top: 70%;      
+    right: 50%;
+    transform: translate(-50%, -50%);  
+    text-align: center;
+    color: white;
+    z-index: 2;
+    
+}
+
+.shoes-content h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.shoes-content h2 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+#things{
+    border: 1px solid green;
+    height: 300px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+     border: none; 
+}
+.dress1,.dress2,.dress3,.dress4{
+    border: 1px solid red;
+    height: 100%;
+    width: 25%;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+     border: none; 
+}
+
+.dress1{
+   background-image: url("https://i.pinimg.com/736x/09/2d/92/092d92ee0464aacd45b6b1f9e5382cf9.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.dress2{
+    background-image: url("https://i.pinimg.com/564x/85/22/34/8522346c05525356198706df30c7ebe0.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.dress3{
+    background-image: url("https://cdn.myportfolio.com/1d56043525a5e9a8be745a272ca7e8a1/1b490de6-0188-4d3a-b7a0-5949bb547c62_rw_1920.jpg?h=fd489c2f9e818160be7509d6701519e8");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.dress4{
+    background-image: url("https://i.pinimg.com/736x/c5/46/cb/c546cb746938fab3469197a00f41c0ff.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+#squid{
+    border: 2px solid green;
+    height: 400px;
+    width: 100%;
+     background-image: url("https://wallpapers.com/images/hd/intimidating-squid-game-pfp-8dswmnf1mopmkpza.jpg");
+    background-size: 100% 100%;
+    color: aliceblue;
+    position: relative;   
+     border: none; 
+}
+.squid-content {
+    position: absolute;   
+    top: 70%;      
+    right: 45%;
+    transform: translate(-50%, -50%);  
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+
+.squid-content h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.squid-content h2 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+
+#style{
+    border: 1px solid green;
+    height: 300px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+     border: none; 
+}
+.img1,.img2,.img3,.img4{
+    border: 1px solid red;
+    height: 100%;
+    width: 25%;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+     border: none; 
+}
+
+.img1{
+   background-image: url("https://assets.ajio.com/medias/sys_master/root/20240807/bOwc/66b383ff6f60443f31f3f5d1/-473Wx593H-469672168-white-MODEL.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.img2{
+    background-image: url("https://m.media-amazon.com/images/I/61r7ZVh7hjL._UY1100_.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.img3{
+    background-image: url("https://akns-images.eonline.com/eol_images/Entire_Site/20241130/rs_1024x759-241230090914-new_year_workout_clothes_hero_image.jpg?fit=around%7C1024:759&output-quality=90&crop=1024:759;center,top");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.img4{
+    background-image: url("https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_300,h_300/global/624241/65/mod01/fnd/IND/fmt/png/BETTER-CLASSICS-Hoodie");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+#sports{
+    border: 1px solid green;
+    height: 300px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+     border: none; 
+}
+.image1,.image2,.image3,.image4,.image5{
+    border: 1px solid red;
+    height: 100%;
+    width: 25%;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+     border: none; 
+}
+
+.image1{
+   background-image: url("https://images.puma.net/images/526610/99/mod04/fnd/ZAF/w/600/h/600/fmt/png/bg/%23FAFAFA");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.image2{
+    background-image: url("https://about.puma.com/sites/default/files/styles/dd_portrait_slider/public/media/portrait-slider/img-7020_0.jpg?itok=zCPzX2xQ");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.image3{
+    background-image: url("https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_600,h_600/global/523081/01/mod01/fnd/IND/fmt/png/Fit-Training-Women's-Dress");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.image4{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQlHzPbpyBp-ZwSIR4PRN-K84021VfC4Um7w&s");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.image5{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpoWsu_1eXs6LdmuEGtKcECUX8v9Cfr2fB6A&s");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+#women-shoe{
+    border: 1px solid green;
+    height: 300px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+     border: none; 
+}
+.women1,.women2,.women3,.women4{
+    border: 1px solid red;
+    height: 100%;
+    width: 25%;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+     border: none; 
+}
+
+.women1{
+   background-image: url("https://sportsstation.in/cdn/shop/files/original-imah4s2ref5pxfhs.jpg?v=1751543797");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.women2{
+    background-image: url("https://rukminim2.flixcart.com/image/704/844/xif0q/shoe/j/e/a/-original-imahdg5w9ajsazzd.jpeg?q=90&crop=false");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.women3{
+    background-image: url("https://images-static.nykaa.com/media/catalog/product/a/c/ac4e333NN_PUMAX00385386_1.jpg?tr=w-500");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.women4{
+    background-image: url("https://rukminim2.flixcart.com/image/704/844/xif0q/shoe/b/h/l/-original-imah4zhpbybefgws.jpeg?q=90&crop=false");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+#parent2,
+#parent3,
+#parent4,
+#kid,
+#sindhu,
+#headliner,
+#cloths,
+#shoes,
+#things,
+#squid,
+#women-shoe {
+    margin-bottom: 15px;  
+     
+}
+
+#chatbot {
+    position: fixed;     
+    bottom: 20px;       
+    right: 20px;        
+    z-index: 1000;      
+}
+
+#chatbot img {
+    width: 60px;      
+    height: 60px;
+    border-radius: 50%;  
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+     border: none; 
+      
+}
+
+ 
+#footer{
+  background: #111;
+  color: #fff;
+  padding: 40px 60px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+  margin: 10px;
+}
+
+.footer-column h3 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin: 8px 0;
+}
+
+.footer-column ul li a {
+  color: #bbb;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+
+.social-icons a {
+  margin-right: 12px;
+  font-size: 20px;
+  color: #bbb;
+}
+
+.social-icons a:hover {
+  color: #fff;
+}
+
+.apps button {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 8px 16px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.apps button:hover {
+  background: #fff;
+  color: #000;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 14px;
+  align-items: center;
+   border: none; 
+}
+
+.payments img {
+  height: 25px;
+  margin-right: 8px;
+}
+
+.country {
+  font-weight: bold;
+}
+
+.copyright {
+  text-align: right;
+}
+
+.copyright a {
+  color: #bbb;
+  text-decoration: none;
+  margin-left: 10px;
+}
+
+
+
+
+ 
